@@ -11,7 +11,7 @@ How it Works
 
 The workflow of this project is as follows:
 
-1.  **Data Processing**: The process\_kitti\_drives.py script is used to handle the raw data from the KITTI dataset drives. It prepares the data for the depth estimation model.
+1.  **Data Processing**: The process\_kitti\_drives.py script is used to handle the raw data from the KITTI dataset drives. It prepares the video for the video depth estimation model.
     
 2.  **Model Evaluation**: The core evaluation is performed in the per\_car\_eval\_wsl\_final.ipynb Jupyter Notebook. This notebook loads the processed data, runs the monocular depth estimation model, and calculates various accuracy metrics.
     
@@ -27,7 +27,7 @@ Files in this Project
 
 *   per\_car\_eval\_wsl\_final.ipynb: A Jupyter Notebook that contains the main code for evaluating the depth estimation model on a per-car basis.
     
-*   process\_kitti\_drives.py: A Python script for processing the raw KITTI dataset drives.
+*   process\_kitti\_drives.py: A Python script for processing the raw KITTI dataset drives into videos.
     
 *   frames\_to\_video.py: A utility script to convert a sequence of image frames into a video file.
     
