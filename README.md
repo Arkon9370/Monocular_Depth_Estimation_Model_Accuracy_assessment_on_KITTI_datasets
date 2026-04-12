@@ -235,6 +235,6 @@ bottom_row = 396               # top + 352
 
 ---
 
-## 📄 License
+## License
 
 This project is open-source and available under the [MIT License](LICENSE). Model weights are subject to their respective licenses on Hugging Face Hub.
