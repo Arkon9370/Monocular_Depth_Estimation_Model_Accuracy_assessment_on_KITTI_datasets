@@ -1,10 +1,10 @@
-# 📏 Monocular Depth Estimation — Per-Vehicle Accuracy Assessment on KITTI
+# Monocular Depth Estimation — Per-Vehicle Accuracy Assessment on KITTI
 
 A rigorous, per-vehicle evaluation framework for **Monocular Depth Estimation (MDE)** models on the **KITTI Eigen Split** dataset. The system uses **Mask2Former** panoptic segmentation to isolate individual vehicles, then benchmarks four state-of-the-art depth models across standard KITTI error metrics, horizontal angle, and distance ranges — with 2D and 3D polynomial trend surface visualizations.
 
 ---
 
-## 📊 Key Results
+## Key Results
 
 | Model | Mean RMSE (m) | Median RMSE (m) | Std RMSE (m) |
 |---|---|---|---|
@@ -17,7 +17,7 @@ A rigorous, per-vehicle evaluation framework for **Monocular Depth Estimation (M
 
 ---
 
-## 🖼️ Result Visualizations
+## Result Visualizations
 
 ### Image Models: DepthPro vs. UniDepthV2
 
@@ -45,7 +45,7 @@ A rigorous, per-vehicle evaluation framework for **Monocular Depth Estimation (M
 
 ---
 
-## 🧠 Models Evaluated
+## Models Evaluated
 
 | Model | Source | Type | Notes |
 |---|---|---|---|
@@ -58,7 +58,7 @@ A rigorous, per-vehicle evaluation framework for **Monocular Depth Estimation (M
 
 ---
 
-## ⚙️ Evaluation Methodology
+## Evaluation Methodology
 
 ### Per-Vehicle Pipeline
 
@@ -112,7 +112,7 @@ KITTI RGB drives are compiled into `.mp4` videos using `process_kitti_drives.py`
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
 .
@@ -135,7 +135,7 @@ KITTI RGB drives are compiled into `.mp4` videos using `process_kitti_drives.py`
 
 ---
 
-## 📦 Dependencies
+## Dependencies
 
 Install all required packages:
 
@@ -158,11 +158,11 @@ Core packages:
 | `einops` / `timm` / `xformers` | UniDepthV2 and transformer model support |
 | `imageio` / `decord` | Video processing |
 
-> ⚠️ **GPU required.** Models are loaded in `float16` on CUDA. A GPU with ≥ 8GB VRAM is recommended.
+ **GPU required.** Models are loaded in `float16` on CUDA. A GPU with ≥ 8GB VRAM is recommended.
 
 ---
 
-## 🚀 Usage
+## Usage
 
 ### 1. Install Dependencies
 
@@ -220,7 +220,7 @@ Update the `root_path` variable in the notebook to point to your local KITTI dat
 
 ---
 
-## 📈 CSV Output Schema
+## CSV Output Schema
 
 | Column | Description |
 |---|---|
@@ -235,7 +235,7 @@ Update the `root_path` variable in the notebook to point to your local KITTI dat
 
 ---
 
-## 🔧 Key Configuration Parameters
+## Key Configuration Parameters
 
 ```python
 # In per_car_eval_wsl_final.ipynb
@@ -252,7 +252,7 @@ bottom_row = 396               # top + 352
 
 ---
 
-## 📚 References
+## References
 
 - Geiger, A. et al. (2012). *Are we ready for Autonomous Driving? The KITTI Vision Benchmark Suite.* CVPR. https://www.cvlibs.net/datasets/kitti/
 - Cheng, B. et al. (2021). *Masked-attention Mask Transformer for Universal Image Segmentation (Mask2Former).* [arXiv:2112.01527](https://arxiv.org/abs/2112.01527)
