@@ -17,34 +17,6 @@ A rigorous, per-vehicle evaluation framework for **Monocular Depth Estimation (M
 
 ---
 
-## Result Visualizations
-
-### Image Models: DepthPro vs. UniDepthV2
-
-**2D Scatter Plots** — GT Depth vs. Predicted Depth, GT Depth vs. RMSE, Horizontal Angle vs. RMSE
-
-![2D Analysis](output_2d_final.png)
-
-**3D Error Distribution** (Linear trend surface)
-
-![3D Analysis](output_3d_final.png)
-
-**3D Error Distribution** (Degree-3 polynomial trend surface)
-
-![3D Analysis Deg3](output_3d_deg3_final.png)
-
-### Video Models: VideoDepth Metric vs. Relative
-
-**2D Scatter Plots**
-
-![Video 2D Analysis](vid_output_500_2d.png)
-
-**3D Error Distribution** (Degree-3 polynomial trend surface)
-
-![Video 3D Analysis](vid_output_500_3d.png)
-
----
-
 ## Models Evaluated
 
 | Model | Source | Type | Notes |
